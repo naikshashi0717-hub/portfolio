@@ -1,0 +1,205 @@
+.btn-animation {
+  transition:
+    color 0.25s ease,
+    background-color 0.25s ease,
+    transform 0.15s ease;
+}
+
+.navbar-wrapper .btn-animation:hover {
+  color: rgb(90, 82, 82);
+  transform: translateY(0) scale(0.96);
+}
+
+.navbar-wrapper .btn-animation.active,
+.navbar-wrapper .btn-animation.active:hover {
+  color: grey;
+}
+
+.short-name:hover .codeicon {
+  animation: iconColorHover 3s linear 7 alternate forwards;
+}
+
+@keyframes iconColorHover {
+  0% {
+    stroke: var(--text-color);
+  }
+  20% {
+    stroke: #ff4d4d;
+  }
+  40% {
+    stroke: #feca57;
+  }
+  60% {
+    stroke: #1dd1a1;
+  }
+  80% {
+    stroke: #54a0ff;
+  }
+  100% {
+    stroke: var(--text-color);
+  }
+}
+
+.name-animation0 {
+  cursor: pointer;
+  background: linear-gradient(
+    90deg,
+    #ffffff 0%,
+    #ff4d4d 20%,
+    #feca57 40%,
+    #1dd1a1 60%,
+    #54a0ff 80%,
+    #ffffff 100%
+  );
+  background-size: 200% auto;
+  background-clip: text;
+  -webkit-background-clip: text;
+}
+
+.name-animation0:hover {
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  animation: nameHover 2s ease 7 alternate forwards;
+}
+
+@keyframes nameHover {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+/* nameFolder animation */
+.CodeCard {
+  transition: all 0.3s ease-in-out;
+}
+
+.CodeCard:hover {
+  transform: scale(1.005);
+}
+/* About animation */
+.AboutSection {
+  transition: all 0.3s ease-in-out;
+}
+
+.AboutSection:hover {
+  transform: scale(1.005);
+}
+
+/* Project animation */
+.ProjectSection {
+  transition: all 0.3s ease-in-out;
+}
+
+.ProjectSection:hover {
+  transform: scale(1.008);
+}
+
+.ProjectCard {
+  transition: all 0.2s ease-in-out;
+}
+
+.ProjectCard:hover {
+  transform: scale(1.008);
+}
+
+.ProjectStatus .TechPill {
+  transition: all 0.2s ease;
+}
+.ProjectStatus:hover,
+.TechPill:hover {
+  background: #39496c;
+}
+
+/* Skills animation */
+
+.SkillsSection,
+.SkillsInfo {
+  transition: all 0.2s ease-in-out;
+}
+.SkillsSectionntainer:hover,
+.SkillsInfo:hover {
+  transform: scale(1.008);
+}
+
+.ProjectStatus .TechPill {
+  transition: all 0.2s ease;
+}
+.languages:hover {
+  background: #39496c;
+}
+
+/* Education animation */
+.EducationCard,
+.EducationSection {
+  transition: all 0.2s ease-in-out;
+}
+.EducationSection:hover,
+.EducationCard:hover {
+  transform: scale(1.008);
+}
+
+.FooterSection {
+  transition: all 0.2s ease-in-out;
+}
+
+.FooterSection:hover {
+  transform: scale(1.008);
+}
+
+/* About page */
+
+.DetailPage,
+.DetailCard {
+  transition: all 0.2s ease-in-out;
+}
+
+.DetailPage:hover,
+.DetailCard:hover {
+  transform: scale(1.008);
+}
+
+.HeadTag {
+  transition: all 0.2s ease-in-out;
+}
+
+.HeadTag:hover {
+  transform: scale(1.01);
+}
+.techpills {
+  transition: all 0.2s ease;
+}
+.techpills:hover {
+  background: #39496c;
+}
+
+.SkillItem {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% {
+    transform: translate(0px, 0px) rotate(0deg);
+  }
+  25% {
+    transform: translate(12px, -18px) rotate(3deg);
+  }
+  50% {
+    transform: translate(-8px, -25px) rotate(-2deg);
+  }
+  75% {
+    transform: translate(-15px, -10px) rotate(4deg);
+  }
+  100% {
+    transform: translate(0px, 0px) rotate(0deg);
+  }
+}
+.SkillCategoryPill {
+  transition: all 0.2s ease-in-out;
+}
+.SkillCategoryPill:hover {
+  background: rgb(82, 80, 80);
+  transform: scale(1.05);
+}

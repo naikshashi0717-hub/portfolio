@@ -1,0 +1,94 @@
+.CodeCard {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  width: 100%;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  overflow: hidden;
+  box-sizing: border-box;
+  height: 50vh;
+  backdrop-filter: blur(10px);
+}
+
+.CodeHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+  height: 30px;
+  padding: 0 0 0 16px;
+  background-color: var(--bg-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.WindowsIcons {
+  display: flex;
+  align-items: stretch;
+  height: 100%;
+}
+
+.icon {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 100%;
+  color: var(--text-color);
+  cursor: pointer;
+}
+
+.FileName {
+  text-align: center;
+  width: 120px;
+  color: var(--text-color);
+  font-size: 0.85rem;
+  font-family: monospace;
+  border-radius: 10px;
+  border: 1px solid var(--border-color);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.CodeBody {
+  margin: 0;
+  padding: 24px;
+  color: var(--text-color);
+  font-family: "Fira Code", "Consolas", monospace;
+  font-size: 0.92rem;
+  line-height: 1.75;
+  overflow-x: auto;
+  transition: background-color 0.2s ease;
+}
+
+.keyword {
+  color: #c084fc;
+}
+
+.variable {
+  color: #60a5fa;
+}
+
+.string {
+  color: #4ade80;
+}
+
+.func {
+  color: #fbbf24;
+}
+
+.minus:hover,
+.square:hover {
+  background-color: var(--hover-bg);
+}
+.X {
+  color: var(--text-color);
+}
+.X:hover {
+  background-color: #e81123;
+  color: var(--text-color);
+}
+
+.FileName:hover {
+  background-color: var(--text-color);
+  color: var(--bg-color);
+}

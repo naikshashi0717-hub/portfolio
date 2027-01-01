@@ -1,0 +1,89 @@
+.NameSection {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: min(1500px, 97vw);
+  min-height: calc(100vh - 95px);
+  margin: 20px auto 20px auto;
+  padding: 48px 56px;
+  background-color: transparent;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-sizing: border-box;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.NameContainer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 48px;
+  width: 100%;
+}
+
+.NameCard,
+.NameOccupation {
+  grid-column: 1;
+  max-width: 560px;
+}
+
+.NameCard {
+  margin-bottom: 12px;
+}
+
+.NamePara {
+  margin: 0;
+  color: var(--text-color);
+  font-size: clamp(2.2rem, 4vw, 3.4rem);
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.NameOccupation {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.NameOccuPara {
+  margin: 0;
+  color: var(--text-color);
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.Namedetails {
+  margin: 0;
+  color: var(--muted-text);
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+@media (max-width: 900px) {
+  .NameSection {
+    min-height: auto;
+    padding: 32px 20px;
+  }
+
+  .NameContainer {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .NameCard,
+  .NameOccupation,
+  .CodeCard {
+    grid-column: 1;
+    grid-row: auto;
+    max-width: 100%;
+  }
+  .CodeCard {
+    height: auto;
+    min-height: 240px;
+  }
+  .CodeBody {
+    padding: 16px;
+    font-size: 0.8rem;
+  }
+}

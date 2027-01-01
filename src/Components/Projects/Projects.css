@@ -1,0 +1,111 @@
+.ProjectSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(1450px, 92vw);
+  margin: 20px auto;
+  padding: 28px 24px;
+  gap: 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+.ProjectsHeading {
+  width: 100%;
+  margin: 0;
+  color: var(--text-color);
+  font-size: 1.7rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.ProjectsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  box-sizing: border-box;
+}
+.ProjectCard {
+  width: 25vw;
+  height: 30vh;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  box-sizing: border-box;
+  backdrop-filter: blur(5px);
+}
+
+.ProjectTitle {
+  display: flex;
+  margin: 0;
+  color: var(--text-color);
+  font-weight: 600;
+  font-size: 1.2rem;
+  text-align: center;
+}
+
+.ProjectStatus {
+  margin: 10px 0;
+  width: fit-content;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 3px 8px;
+  border-radius: 8px;
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-color);
+  font-size: 0.8rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.ProjectDescp {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-color);
+}
+
+.projectTech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.TechPill {
+  padding: 3px 10px;
+  border-radius: 8px;
+  background: var(--bg-color);
+  border: 1px solid var(--border-color);
+  font-size: 0.75rem;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--text-color);
+}
+
+@media (max-width: 1024px) {
+  .ProjectsGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ProjectCard {
+    width: 100%;
+    height: auto;
+  }
+}
+
+@media (max-width: 600px) {
+  .ProjectSection {
+    padding: 20px 16px;
+  }
+
+  .ProjectsGrid {
+    grid-template-columns: 1fr;
+  }
+}

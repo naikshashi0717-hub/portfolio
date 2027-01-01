@@ -1,0 +1,65 @@
+.EducationSection {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: min(1450px, 92vw);
+  margin: 5px auto 10px auto;
+  padding: 28px 24px;
+  gap: 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  box-sizing: border-box;
+  z-index: 1;
+}
+
+.EducationHead {
+  text-align: center;
+  width: 100%;
+  color: var(--text-color);
+  margin: 0;
+  font-size: 1.7rem;
+  font-weight: 700;
+}
+
+.EductaionContainer {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  backdrop-filter: blur(5px);
+  gap: 24px;
+}
+
+.EducationCard {
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 28px 24px;
+}
+
+.EducationLevel {
+  align-self: flex-start;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  padding: 4px 12px;
+}
+
+.EducationInstitution {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 4px 0 0;
+  color: var(--text-color);
+}
+
+.EduationAdress {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+  color: var(--muted-text);
+}

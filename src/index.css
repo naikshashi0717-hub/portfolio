@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  --bg-color: #000000;
+  --card-bg: #000000;
+  --text-color: #ffffff;
+  --hover-bg: rgba(255, 255, 255, 0.1);
+  --hover-bg-1: #ffffff;
+  --hover-text-color: #000000;
+  --muted-text: #aaaaaa;
+  --border-color: #444444;
+  --nav-bg: rgba(0, 0, 0, 0.8);
+  --pills-color: rgba(162, 194, 238, 0.16);
+
+  --thread-line: #444444;
+  --thread-glow: rgba(255, 255, 255, 0.6);
+
+  --panel-color-1: #222222;
+  --panel-color-2: #0b0b0b;
+}
+
+[data-theme="light"] {
+  --bg-color: #f5f5f5;
+  --card-bg: #ffffff;
+  --text-color: #111111;
+  --hover-bg: rgba(0, 0, 0, 0.06);
+  --hover-bg-1: #111111;
+  --hover-text-color: #ffffff;
+  --muted-text: #555555;
+  --border-color: #cccccc;
+  --nav-bg: rgba(255, 255, 255, 0.85);
+  --pills-color: rgba(162, 194, 238, 0.16);
+
+  --thread-line: #bbbbbb;
+  --thread-glow: rgba(0, 0, 0, 0.35);
+
+  --panel-color-1: #ffffff;
+  --panel-color-2: #d6d9de;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    min-height: 100%;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    margin: 0;
+    scroll-behavior: smooth;
+    transition:
+      background-color 0.25s ease,
+      color 0.25s ease;
+  }
+  section {
+    scroll-margin-top: 80px;
+  }
+}
+
+.ProjectLinkContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.ProjBtn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  height: 42px;
+  padding: 0 20px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  text-decoration: none;
+  border-radius: 8px;
+  white-space: nowrap;
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-color);
+  box-sizing: border-box;
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
