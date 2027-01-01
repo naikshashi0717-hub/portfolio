@@ -38,7 +38,7 @@ const Nameinfo = () => {
                 </Link>
 
                 <a
-                  href="/Shashidhara Venkatesh Naik Resume.pdf"
+                  href="/ShashidharaVenkateshNaikResume"
                   className="ProjBtn primaryBtn"
                   download="Shashidhara Venkatesh Naik Resume (1)"
                 >
