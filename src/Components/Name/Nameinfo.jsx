@@ -84,7 +84,7 @@ const Nameinfo = () => {
                 <span className="string">'Full-Stack web development'</span>
                 {"\n}"};{"\n\n"}
                 <span className="variable">developer</span>.
-                <span className="func">infinieChances</span>();
+                <span className="func">infiniteChances</span>();
               </code>
             </pre>
           </div>
