@@ -1,4 +1,4 @@
-// import React from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 import "./Thread.css";
 import About from "./Components/About/About";
