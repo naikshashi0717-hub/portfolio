@@ -44,6 +44,7 @@ const Navbar = () => {
             className="nav-link btn-animation"
             onClick={toggleTheme}
             style={{ background: "none", border: "none", cursor: "pointer" }}
+            aria-label="Toggle dark and light theme"
           >
             {Theme === "dark" ? <Sun size={18} /> : <Moon size={18} />}
           </button>
