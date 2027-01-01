@@ -87,3 +87,18 @@
     font-size: 0.8rem;
   }
 }
+
+@media (max-width: 830px) {
+  .CodeCard {
+    display: none;
+  }
+
+  .NameSection {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .ProjectLinkContainer {
+    justify-content: center;
+  }
+}
