@@ -32,3 +32,7 @@ A multi-page personal developer portfolio built with **React.js** and **Vite**, 
    ```bash
    git clone  https://github.com/naikshashi0717-hub/portfolio.git
    ```
+2. **Navigate into the project directory**
+   ```bash
+   cd portfolio
+   ```
