@@ -1,16 +1,34 @@
-# React + Vite
+# Shashi Naik — Personal Developer Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A multi-page personal developer portfolio built with **React.js** and **Vite**, showcasing my projects, technical skills, education, and resume.
 
-Currently, two official plugins are available:
+🌐 **Live Demo:** [https://shashi-naik.vercel.app/](https://shashi-naik.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Multi-Page Navigation:** Smooth client-side routing with React Router (`Home`, `About`, `Skills`, `Projects`, `Education`)
+- **Dark / Light Theme Switcher:** Toggle between dark and light modes seamlessly
+- **Developer Code Card:** Interactive-style `Developer.jsx` intro card on the home section
+- **Resume Download:** One-click PDF resume download
+- **Responsive Design:** Optimized for desktop, tablet, and mobile screens
+- **Web Analytics:** Integrated with Vercel Web Analytics for visitor tracking
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **Frontend:** React.js, HTML5, CSS3, JavaScript (ES6+)
+- **Routing & Icons:** React Router, Lucide React
+- **Build Tool:** Vite
+- **Deployment & Analytics:** Vercel, Vercel Web Analytics
+
+---
+
+## 🚀 Run Locally
+
+1. **Clone the repository**
+   ```bash
+   git clone [https://github.com/naikshashi0717-hub/personal-portfolio.git](https://github.com/naikshashi0717-hub/personal-portfolio.git)
+   ```
