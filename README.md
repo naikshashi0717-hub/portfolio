@@ -30,5 +30,5 @@ A multi-page personal developer portfolio built with **React.js** and **Vite**, 
 
 1. **Clone the repository**
    ```bash
-   git clone [https://github.com/naikshashi0717-hub/personal-portfolio.git](https://github.com/naikshashi0717-hub/personal-portfolio.git)
+   git clone [https://github.com/naikshashi0717-hub/portfolio.git](https://github.com/naikshashi0717-hub/portfolio.git)
    ```
