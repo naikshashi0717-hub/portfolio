@@ -119,7 +119,7 @@
 .SkillsInfo {
   transition: all 0.2s ease-in-out;
 }
-.SkillsSectionntainer:hover,
+.SkillsSection:hover,
 .SkillsInfo:hover {
   transform: scale(1.008);
 }
